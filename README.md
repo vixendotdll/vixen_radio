@@ -7,6 +7,8 @@ yes im writing this at 2 am how could you tell?
 
 version 4.1.3 on the first public release lmao
 
+chat plz don't copyright smite me
+
 # requirements:
 
 mpv python module
