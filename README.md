@@ -6,3 +6,13 @@ can be used as a way to play music into a virtual mic but its pipewire only bc i
 yes im writing this at 2 am how could you tell?
 
 version 4.1.3 on the first public release lmao
+
+# requirements:
+
+mpv python module
+
+mpv 
+
+figlet or banner
+
+pw-loopback
