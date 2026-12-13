@@ -1,5 +1,5 @@
 # vixen_radio
-fancy mpv frontent
+fancy mpv frontend
 
 can be used as a way to play music into a virtual mic but its pipewire only bc im too lazy to add pulseaudio support
 
