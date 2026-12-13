@@ -1,2 +1,6 @@
 # vixen_radio
-program i primarily use for playing music into a virtual mic but can be used as a music only mpv frontend (LINUX ONLY)
+fancy mpv frontent
+
+can be used as a way to play music into a virtual mic but its pipewire only bc im too lazy to add pulseaudio support
+
+yes im writing this at 2 am how could you tell?
