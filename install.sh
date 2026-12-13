@@ -14,6 +14,10 @@ echo "creating dirs..."
 mkdir -p "$HOME/.local/share/vixen_radio"/{verity,jschlatt} "$HOME/vixen_radio"
 echo "downloading files..."
 (
+  cd "$HOME/vixen_radio"
+  wget -O "vixen_radio.py" "https://raw.githubusercontent.com/vixendotdll/vixen_radio/main/vixen_radio.py"
+)
+(
   cd "$HOME/.local/share/vixen_radio/verity"
   wget -O "verity.mp3" "https://raw.githubusercontent.com/vixendotdll/vixen_radio/main/assets/verity.mp3"
   yt-dlp -t mp3 -o "lord_verity.mp3" "https://www.youtube.com/watch?v=lhCPiauHI-g"
