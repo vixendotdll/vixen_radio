@@ -31,7 +31,7 @@ header=r"""
  ▓▌   ▐ ▌  ▐█▒▄▀▌      ░▒░       ▒░  ▓▒▀    ▐ ▌  ▐ ▌        ▐ ▌       ▒░   ▐░▌    ▌   ▐█▌   ▐█▒▄▀▌  ▒░    ░░
 ▐▀    ▐░▌  ▄░░▄▀       ▐░▌       ░▌         ▐░▌  ▐░▌        ▐░▌       ░▌   ▐▒▌  ░░▌   ▐░▌   ▄░░▄▀   ░▌    ▐▒
  ▀▄  ▄▒░  ▌▐▒░▄   ▄    ▄░▄    ▄ ▄░▄    ▄    ▐▒▓▄ ▐▒▓▄       ▐▒▓▄     ▄░▄   ▐▓▌  ▐▒▒▄  ▓▒▌  ▌▐▒░▄   ▄░▄    ▄▓▄
-   ▀▒▓▀    ■▓▀     ▀▓▒░▀▀▀░▒▓▀   ▀▀░▒▓▀      ▓▀   ▓▀         ▓▀       ▀▀░▒▓█▀█▀  ▀▓▓█▄▀▓█▄  ■▓▀     ▀▀░▒▓█▀▀     v4.1.3
+   ▀▒▓▀    ■▓▀     ▀▓▒░▀▀▀░▒▓▀   ▀▀░▒▓▀      ▓▀   ▓▀         ▓▀       ▀▀░▒▓█▀█▀  ▀▓▓█▄▀▓█▄  ■▓▀     ▀▀░▒▓█▀▀     v4.1.4
                                                                                    ▀▀ ▀
 """ + "\n"
 verity="""
@@ -69,7 +69,7 @@ help_text=r"""
  ▒▓   ▐░▌  ▐█▓▀▓▌     ▐▒▓▒▌      ▓▒▌  ▄░▒▀  ▐▌   ▐▒▌        ▐▌        ▓▒▌  ▐▌   ░░▌   ▐█▌   ▐█▓▀▓▌  ▓▒▌  ▐░░
  ▓▌   ▐ ▌  ▐█▒▄▀▌      ░▒░       ▒░  ▓▒▀    ▐ ▌  ▐ ▌        ▐ ▌       ▒░   ▐░▌    ▌   ▐█▌   ▐█▒▄▀▌  ▒░    ░░
 ▐▀    ▐░▌  ▄░░▄▀       ▐░▌       ░▌         ▐░▌  ▐░▌        ▐░▌       ░▌   ▐▒▌  ░░▌   ▐░▌   ▄░░▄▀   ░▌    ▐▒
- ▀▄  ▄▒░  ▌▐▒░▄   ▄    ▄░▄    ▄ ▄░▄    ▄    ▐▒▓▄ ▐▒▓▄       ▐▒▓▄     ▄░▄   ▐▓▌  ▐▒▒▄  ▓▒▌  ▌▐▒░▄   ▄░▄    ▄▓▄    version: 4.1.3
+ ▀▄  ▄▒░  ▌▐▒░▄   ▄    ▄░▄    ▄ ▄░▄    ▄    ▐▒▓▄ ▐▒▓▄       ▐▒▓▄     ▄░▄   ▐▓▌  ▐▒▒▄  ▓▒▌  ▌▐▒░▄   ▄░▄    ▄▓▄    version: 4.1.4
    ▀▒▓▀    ■▓▀     ▀▓▒░▀▀▀░▒▓▀   ▀▀░▒▓▀      ▓▀   ▓▀         ▓▀       ▀▀░▒▓█▀█▀  ▀▓▓█▄▀▓█▄  ■▓▀     ▀▀░▒▓█▀▀      by vixen.dll
                                                                                    ▀▀ ▀
  /‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾‾\
@@ -125,7 +125,7 @@ christmas_header=r"""
  ▓▌   ▐ ▌  ▐█▒▄▀▌      ░▒░       ▒░  ▓▒▀    ▐ ▌  ▐ ▌        ▐ ▌       ▒░   ▐░▌    ▌   ▐█▌   ▐█▒▄▀▌  ▒░    ░░                                                                                     `/&\`   t
 ▐▀    ▐░▌  ▄░░▄▀       ▐░▌       ░▌         ▐░▌  ▐░▌        ▐░▌       ░▌   ▐▒▌  ░░▌   ▐░▌   ▄░░▄▀   ░▌    ▐▒                                                                                    ,@.*;@,   r
  ▀▄  ▄▒░  ▌▐▒░▄   ▄    ▄░▄    ▄ ▄░▄    ▄    ▐▒▓▄ ▐▒▓▄       ▐▒▓▄     ▄░▄   ▐▓▌  ▐▒▒▄  ▓▒▌  ▌▐▒░▄   ▄░▄    ▄▓▄                                                                                  /_o.I %_\   e
-   ▀▒▓▀    ■▓▀     ▀▓▒░▀▀▀░▒▓▀   ▀▀░▒▓▀      ▓▀   ▓▀         ▓▀       ▀▀░▒▓█▀█▀  ▀▓▓█▄▀▓█▄  ■▓▀     ▀▀░▒▓█▀▀     v4.1.3                                                                       (`'--:o(_@;   e
+   ▀▒▓▀    ■▓▀     ▀▓▒░▀▀▀░▒▓▀   ▀▀░▒▓▀      ▓▀   ▓▀         ▓▀       ▀▀░▒▓█▀█▀  ▀▓▓█▄▀▓█▄  ■▓▀     ▀▀░▒▓█▀▀     v4.1.4                                                                       (`'--:o(_@;   e
                                                                                    ▀▀ ▀                                                                                                      /`;--.,__ `')
                                                                                                                                                                                             ;@`o % O,*`'`&\  b
                                                                                   _..._                                                                                   ___              (`'--)_@ ;o %'()\  y
@@ -248,7 +248,7 @@ def runFtext(cmd: list[str], fallback: str) -> str:
 
 
 def initPlayer():
-    # video=False so cover art doesnt open a window
+    # video=False so cover art doesn't open a window
     if vmic:
         return mpv.MPV(
             audio_device="pulse/vixen_radio_sink",
@@ -367,14 +367,13 @@ try:
             sys.stdout.write("\033[J")  # clear anything left below
             sys.stdout.flush()
     else: # hey, its me, its verity
-        # alt buffer layer
         player=initPlayer()
+        # alt buffer layer
         sys.stdout.write("\033[?1049h")
-        sys.stdout.write("\033[2J")  # clear terminal
+        sys.stdout.write("\033[2J") 
         sys.stdout.flush()
         sys.stdout.write(verity)
         sys.stdout.flush()
-        sleep(3)
         if randint(0, 99) == 0: # 1/100
             player.play(os.path.expanduser("~/.local/share/vixen_radio/verity/lord_verity.mp3"))
         else:
