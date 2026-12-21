@@ -72,6 +72,12 @@ and it should be setup
 
 simply run "vixen_radio" in the terminal to run the program 
 
+# updating
+run install.sh with the -u or --upgrade flag
+
+# uninstalling
+run install.sh with the -r or --remove flag
+
 # requirements:
 the program won't work as intended without these programs
 
