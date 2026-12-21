@@ -10,23 +10,41 @@ i would consider these better read in the help message
 
 however it was recommended that i should have this
 >-h or --help:
+>
 >  displays the help message
+>
 >-c or --christmas:
+>
 >  uses the christmas header instead
+>
 >  of the regular one
+>
 >-b or --banner:
->  uses the banner program instead 
+>
+>  uses the banner program instead
+>
 >  of figlet
+>
 >-v or --virt-mic:
+>
 >  enables the virtual microphone
+> 
 >  which plays audio into a virtual
+>  
 >  microphone instead of the default
+>  
 >  pipewire sink
+>
 >-V or --verity:
+>
 >  it's better shown than explained
+>
 >-d or --directory:
+>
 >  uses an alternate directory for
+>  
 >  songs instead of
+>  
 >  ~/.local/share/vixen_radio
 
 # installing 
