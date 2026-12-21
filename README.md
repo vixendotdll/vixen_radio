@@ -78,7 +78,8 @@ the program won't work as intended without these programs
 banner often doesn't include certain flags that figlet does for many distros
 
 so figlet is preferred
->mpv python module
->mpv 
->figlet or banner
->pw-loopback
+
+-mpv python module
+-mpv 
+-figlet or banner
+-pw-loopback
