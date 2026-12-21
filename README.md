@@ -51,7 +51,7 @@ however it was recommended that i should have this
 >
 >---
 >
->-d or --directory:
+>-d or --dir:
 >
 >  uses an alternate directory for
 >  
