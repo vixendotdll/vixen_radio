@@ -9,9 +9,13 @@ no i don't own the verity song please don't kill me
 i would consider these better read in the help message
 
 however it was recommended that i should have this
+>---
+>
 >-h or --help:
 >
 >  displays the help message
+>
+>---
 >
 >-c or --christmas:
 >
@@ -19,11 +23,15 @@ however it was recommended that i should have this
 >
 >  of the regular one
 >
+>---
+>
 >-b or --banner:
 >
 >  uses the banner program instead
 >
 >  of figlet
+>
+>---
 >
 >-v or --virt-mic:
 >
@@ -35,9 +43,13 @@ however it was recommended that i should have this
 >  
 >  pipewire sink
 >
+>---
+>
 >-V or --verity:
 >
 >  it's better shown than explained
+>
+>---
 >
 >-d or --directory:
 >
@@ -46,6 +58,8 @@ however it was recommended that i should have this
 >  songs instead of
 >  
 >  ~/.local/share/vixen_radio
+>
+>---
 
 # installing 
 for installing the program simply go to releases and pick the most recent one
